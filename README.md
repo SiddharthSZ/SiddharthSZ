@@ -1,5 +1,6 @@
-<h1 align="center">Siddharth Zinzuwadia</h1>
-<h3 align="center">Senior React Native &amp; Frontend Engineer · Rajkot, India</h3>
+<p align="center">
+  <img src="banner.svg" alt="Siddharth Zinzuwadia - Senior React Native and Frontend Engineer" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/SiddharthSZ/SiddharthSZ">
