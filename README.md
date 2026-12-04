@@ -1,7 +1,5 @@
-<!-- Header banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:2563eb,100:06b6d4&text=Siddharth%20Zinzuwadia&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Senior%20React%20Native%20%26%20Frontend%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Siddharth Zinzuwadia banner" />
-</p>
+<h1 align="center">Siddharth Zinzuwadia</h1>
+<h3 align="center">Senior React Native &amp; Frontend Engineer · Rajkot, India</h3>
 
 <p align="center">
   <a href="https://github.com/SiddharthSZ/SiddharthSZ">
@@ -86,8 +84,4 @@
   <a href="https://www.linkedin.com/in/siddharth-zinzuwadia-764a81138"><img src="https://img.shields.io/badge/LinkedIn-Siddharth%20Zinzuwadia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:sidziz2207@gmail.com"><img src="https://img.shields.io/badge/Gmail-sidziz2207@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://siddharthz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0f172a,50:2563eb,100:06b6d4&section=footer" alt="Footer" />
 </p>
