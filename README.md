@@ -23,54 +23,55 @@
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<h3 align="center">📱 Mobile</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,androidstudio,xcode&theme=dark" alt="Mobile icons" /><br/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/React_Native_Web-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-</p>
-
-<h3 align="center">🌐 Frontend</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs&theme=dark" alt="Frontend icons" />
-</p>
-
-<h3 align="center">🧠 State &amp; Data</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=redux,graphql,sqlite&theme=dark" alt="State and data icons" /><br/>
-  <img src="https://img.shields.io/badge/Redux--Saga-764ABC?style=flat-square&logo=redux-saga&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux--Thunk-764ABC?style=flat-square&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Context_API-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" />
-</p>
-
-<h3 align="center">⚡ Real-time</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Real--time_Chat-2563eb?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI_Feature_Integration_(Frontend)-7c3aed?style=flat-square" />
-</p>
-
-<h3 align="center">🏗️ Architecture &amp; Security</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Nx_Mono--repo-143055?style=flat-square&logo=nx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Offline--First-0ea5e9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cross--Platform-0ea5e9?style=flat-square" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/API_Encryption-16a34a?style=flat-square" />
-  <img src="https://img.shields.io/badge/Encrypted_SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-</p>
-
-<h3 align="center">🧰 DevOps &amp; Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,githubactions,jest&theme=dark" alt="Tools icons" /><br/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" />
-  <img src="https://img.shields.io/badge/App_Store_%26_Play_Store_Releases-0d96f6?style=flat-square&logo=appstore&logoColor=white" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <b>📱 Mobile</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,androidstudio,xcode&theme=dark" alt="Mobile" /><br/>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/React_Native_Web-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <b>🌐 Frontend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs&theme=dark" alt="Frontend" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <b>🧠 State &amp; Data</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=redux,graphql,sqlite&theme=dark" alt="State and data" /><br/>
+      <img src="https://img.shields.io/badge/Redux--Saga-764ABC?style=flat-square&logo=redux-saga&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redux--Thunk-764ABC?style=flat-square&logo=redux&logoColor=white" />
+      <img src="https://img.shields.io/badge/Context_API-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <b>⚡ Real-time</b><br/><br/>
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+      <img src="https://img.shields.io/badge/Real--time_Chat-2563eb?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI_Feature_Integration_(Frontend)-7c3aed?style=flat-square" />
+    </td>
+    <td align="center" valign="top">
+      <b>🏗️ Architecture &amp; Security</b><br/><br/>
+      <img src="https://img.shields.io/badge/Nx_Mono--repo-143055?style=flat-square&logo=nx&logoColor=white" />
+      <img src="https://img.shields.io/badge/Offline--First-0ea5e9?style=flat-square" />
+      <img src="https://img.shields.io/badge/Cross--Platform-0ea5e9?style=flat-square" />
+      <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+      <img src="https://img.shields.io/badge/API_Encryption-16a34a?style=flat-square" />
+      <img src="https://img.shields.io/badge/Encrypted_SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+    </td>
+    <td align="center" valign="top">
+      <b>🧰 DevOps &amp; Tools</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,githubactions,jest&theme=dark" alt="Tools" /><br/>
+      <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+      <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" />
+      <img src="https://img.shields.io/badge/Store_Releases-0d96f6?style=flat-square&logo=appstore&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
