@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Siddharth Zinzuwadia - Senior React Native and Frontend Engineer">
+<defs>
+<radialGradient id="g1" cx="25%" cy="0%" r="70%"><stop offset="0" stop-color="hsl(210,100%,60%)" stop-opacity=".28"/><stop offset="1" stop-color="hsl(210,100%,60%)" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="80%" cy="100%" r="70%"><stop offset="0" stop-color="hsl(190,95%,50%)" stop-opacity=".22"/><stop offset="1" stop-color="hsl(190,95%,50%)" stop-opacity="0"/></radialGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="hsl(210,100%,70%)"/><stop offset="1" stop-color="hsl(190,95%,60%)"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="300" rx="18"/></clipPath>
+<style>
+.p{animation-name:rise;animation-iteration-count:infinite;animation-timing-function:linear;opacity:0}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:var(--op)}90%{opacity:var(--op)}100%{transform:translate(var(--dx),-330px);opacity:0}}
+.t{animation-name:tw;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:.8}}
+text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="300" fill="hsl(220,20%,4%)"/>
+<rect width="1200" height="300" fill="url(#g1)"/>
+<rect width="1200" height="300" fill="url(#g2)"/>
+<circle class="p" cx="389" cy="310" r="1.8" fill="hsl(210,100%,62%)" style="--dx:4px;--op:0.85;animation-duration:14.4s;animation-delay:-1.4s" transform="translate(0,0)"/>
+<circle class="p" cx="258" cy="310" r="1.5" fill="hsl(210,100%,62%)" style="--dx:16px;--op:0.42;animation-duration:7.8s;animation-delay:-3.3s" transform="translate(0,0)"/>
+<circle class="p" cx="268" cy="310" r="2.3" fill="hsl(190,100%,62%)" style="--dx:3px;--op:0.42;animation-duration:7.4s;animation-delay:-1.6s" transform="translate(0,0)"/>
+<circle class="p" cx="503" cy="310" r="1.7" fill="hsl(210,100%,62%)" style="--dx:-16px;--op:0.40;animation-duration:7.9s;animation-delay:-4.5s" transform="translate(0,0)"/>
+<circle class="p" cx="855" cy="310" r="1.8" fill="hsl(190,100%,62%)" style="--dx:-9px;--op:0.67;animation-duration:13.1s;animation-delay:-5.6s" transform="translate(0,0)"/>
+<circle class="p" cx="544" cy="310" r="2.1" fill="hsl(210,100%,62%)" style="--dx:-0px;--op:0.54;animation-duration:7.7s;animation-delay:-2.3s" transform="translate(0,0)"/>
+<circle class="p" cx="539" cy="310" r="0.9" fill="hsl(190,100%,62%)" style="--dx:22px;--op:0.58;animation-duration:8.5s;animation-delay:-2.9s" transform="translate(0,0)"/>
+<circle class="p" cx="1154" cy="310" r="1.7" fill="hsl(190,100%,62%)" style="--dx:-0px;--op:0.79;animation-duration:10.1s;animation-delay:-3.5s" transform="translate(0,0)"/>
+<circle class="p" cx="83" cy="310" r="1.2" fill="hsl(210,100%,62%)" style="--dx:7px;--op:0.90;animation-duration:7.5s;animation-delay:-5.3s" transform="translate(0,0)"/>
+<circle class="p" cx="986" cy="310" r="1.4" fill="hsl(190,100%,62%)" style="--dx:-17px;--op:0.41;animation-duration:7.2s;animation-delay:-3.3s" transform="translate(0,0)"/>
+<circle class="p" cx="71" cy="310" r="1.0" fill="hsl(210,100%,62%)" style="--dx:-0px;--op:0.44;animation-duration:10.6s;animation-delay:-9.7s" transform="translate(0,0)"/>
+<circle class="p" cx="482" cy="310" r="1.0" fill="hsl(190,100%,62%)" style="--dx:-4px;--op:0.55;animation-duration:14.8s;animation-delay:-4.1s" transform="translate(0,0)"/>
+<circle class="p" cx="1061" cy="310" r="1.0" fill="hsl(210,100%,62%)" style="--dx:-24px;--op:0.81;animation-duration:8.4s;animation-delay:-5.5s" transform="translate(0,0)"/>
+<circle class="p" cx="219" cy="310" r="1.0" fill="hsl(190,100%,62%)" style="--dx:-19px;--op:0.82;animation-duration:12.5s;animation-delay:-4.0s" transform="translate(0,0)"/>
+<circle class="p" cx="1140" cy="310" r="2.0" fill="hsl(190,100%,62%)" style="--dx:19px;--op:0.79;animation-duration:15.1s;animation-delay:-11.8s" transform="translate(0,0)"/>
+<circle class="p" cx="471" cy="310" r="1.0" fill="hsl(190,100%,62%)" style="--dx:-15px;--op:0.44;animation-duration:7.6s;animation-delay:-0.5s" transform="translate(0,0)"/>
+<circle class="p" cx="408" cy="310" r="0.8" fill="hsl(210,100%,62%)" style="--dx:6px;--op:0.39;animation-duration:11.8s;animation-delay:-11.2s" transform="translate(0,0)"/>
+<circle class="p" cx="250" cy="310" r="1.8" fill="hsl(190,100%,62%)" style="--dx:-19px;--op:0.62;animation-duration:12.4s;animation-delay:-5.9s" transform="translate(0,0)"/>
+<circle class="p" cx="1173" cy="310" r="1.3" fill="hsl(210,100%,62%)" style="--dx:-12px;--op:0.81;animation-duration:7.9s;animation-delay:-2.7s" transform="translate(0,0)"/>
+<circle class="p" cx="194" cy="310" r="2.3" fill="hsl(190,100%,62%)" style="--dx:-24px;--op:0.64;animation-duration:8.3s;animation-delay:-4.5s" transform="translate(0,0)"/>
+<circle class="p" cx="1174" cy="310" r="1.9" fill="hsl(190,100%,62%)" style="--dx:-7px;--op:0.47;animation-duration:11.7s;animation-delay:-10.6s" transform="translate(0,0)"/>
+<circle class="p" cx="650" cy="310" r="1.8" fill="hsl(210,100%,62%)" style="--dx:12px;--op:0.47;animation-duration:14.3s;animation-delay:-11.7s" transform="translate(0,0)"/>
+<circle class="p" cx="621" cy="310" r="0.8" fill="hsl(210,100%,62%)" style="--dx:-15px;--op:0.68;animation-duration:14.1s;animation-delay:-6.7s" transform="translate(0,0)"/>
+<circle class="p" cx="413" cy="310" r="2.0" fill="hsl(190,100%,62%)" style="--dx:-14px;--op:0.47;animation-duration:15.6s;animation-delay:-5.7s" transform="translate(0,0)"/>
+<circle class="p" cx="236" cy="310" r="1.8" fill="hsl(210,100%,62%)" style="--dx:15px;--op:0.40;animation-duration:11.3s;animation-delay:-7.4s" transform="translate(0,0)"/>
+<circle class="p" cx="793" cy="310" r="2.1" fill="hsl(210,100%,62%)" style="--dx:14px;--op:0.53;animation-duration:11.3s;animation-delay:-2.0s" transform="translate(0,0)"/>
+<circle class="p" cx="961" cy="310" r="1.4" fill="hsl(190,100%,62%)" style="--dx:-17px;--op:0.90;animation-duration:13.7s;animation-delay:-1.2s" transform="translate(0,0)"/>
+<circle class="p" cx="33" cy="310" r="1.5" fill="hsl(210,100%,62%)" style="--dx:-1px;--op:0.87;animation-duration:12.5s;animation-delay:-7.5s" transform="translate(0,0)"/>
+<circle class="p" cx="187" cy="310" r="0.8" fill="hsl(210,100%,62%)" style="--dx:-3px;--op:0.83;animation-duration:11.7s;animation-delay:-11.0s" transform="translate(0,0)"/>
+<circle class="p" cx="991" cy="310" r="1.2" fill="hsl(190,100%,62%)" style="--dx:-9px;--op:0.65;animation-duration:11.5s;animation-delay:-8.8s" transform="translate(0,0)"/>
+<circle class="p" cx="1001" cy="310" r="2.0" fill="hsl(190,100%,62%)" style="--dx:1px;--op:0.80;animation-duration:13.0s;animation-delay:-10.6s" transform="translate(0,0)"/>
+<circle class="p" cx="1054" cy="310" r="1.0" fill="hsl(210,100%,62%)" style="--dx:5px;--op:0.78;animation-duration:14.9s;animation-delay:-11.5s" transform="translate(0,0)"/>
+<circle class="p" cx="180" cy="310" r="1.8" fill="hsl(210,100%,62%)" style="--dx:1px;--op:0.66;animation-duration:12.0s;animation-delay:-3.9s" transform="translate(0,0)"/>
+<circle class="p" cx="941" cy="310" r="1.7" fill="hsl(210,100%,62%)" style="--dx:-20px;--op:0.60;animation-duration:8.7s;animation-delay:-0.4s" transform="translate(0,0)"/>
+<circle class="p" cx="33" cy="310" r="0.9" fill="hsl(190,100%,62%)" style="--dx:1px;--op:0.73;animation-duration:12.5s;animation-delay:-6.3s" transform="translate(0,0)"/>
+<circle class="p" cx="543" cy="310" r="1.6" fill="hsl(210,100%,62%)" style="--dx:22px;--op:0.49;animation-duration:13.3s;animation-delay:-11.7s" transform="translate(0,0)"/>
+<circle class="p" cx="671" cy="310" r="2.1" fill="hsl(210,100%,62%)" style="--dx:-9px;--op:0.72;animation-duration:10.7s;animation-delay:-4.2s" transform="translate(0,0)"/>
+<circle class="p" cx="514" cy="310" r="1.3" fill="hsl(210,100%,62%)" style="--dx:11px;--op:0.71;animation-duration:15.1s;animation-delay:-2.3s" transform="translate(0,0)"/>
+<circle class="p" cx="172" cy="310" r="2.3" fill="hsl(210,100%,62%)" style="--dx:19px;--op:0.44;animation-duration:13.7s;animation-delay:-1.3s" transform="translate(0,0)"/>
+<circle class="p" cx="801" cy="310" r="1.9" fill="hsl(190,100%,62%)" style="--dx:-9px;--op:0.75;animation-duration:10.1s;animation-delay:-2.0s" transform="translate(0,0)"/>
+<circle class="p" cx="23" cy="310" r="1.5" fill="hsl(210,100%,62%)" style="--dx:-10px;--op:0.88;animation-duration:10.5s;animation-delay:-5.4s" transform="translate(0,0)"/>
+<circle class="p" cx="135" cy="310" r="1.2" fill="hsl(210,100%,62%)" style="--dx:20px;--op:0.45;animation-duration:7.8s;animation-delay:-2.1s" transform="translate(0,0)"/>
+<circle class="p" cx="907" cy="310" r="2.2" fill="hsl(190,100%,62%)" style="--dx:1px;--op:0.62;animation-duration:10.7s;animation-delay:-5.7s" transform="translate(0,0)"/>
+<circle class="p" cx="392" cy="310" r="2.1" fill="hsl(210,100%,62%)" style="--dx:22px;--op:0.70;animation-duration:10.8s;animation-delay:-0.8s" transform="translate(0,0)"/>
+<circle class="p" cx="962" cy="310" r="2.2" fill="hsl(210,100%,62%)" style="--dx:-24px;--op:0.90;animation-duration:9.4s;animation-delay:-1.1s" transform="translate(0,0)"/>
+<circle class="p" cx="501" cy="310" r="1.8" fill="hsl(210,100%,62%)" style="--dx:-20px;--op:0.44;animation-duration:11.7s;animation-delay:-2.8s" transform="translate(0,0)"/>
+<circle class="p" cx="60" cy="310" r="1.3" fill="hsl(190,100%,62%)" style="--dx:-3px;--op:0.72;animation-duration:11.8s;animation-delay:-2.4s" transform="translate(0,0)"/>
+<circle class="p" cx="325" cy="310" r="2.4" fill="hsl(210,100%,62%)" style="--dx:3px;--op:0.45;animation-duration:7.1s;animation-delay:-5.2s" transform="translate(0,0)"/>
+<circle class="p" cx="570" cy="310" r="1.0" fill="hsl(190,100%,62%)" style="--dx:19px;--op:0.88;animation-duration:12.9s;animation-delay:-7.0s" transform="translate(0,0)"/>
+<circle class="p" cx="369" cy="310" r="1.2" fill="hsl(210,100%,62%)" style="--dx:7px;--op:0.57;animation-duration:14.5s;animation-delay:-10.2s" transform="translate(0,0)"/>
+<circle class="p" cx="417" cy="310" r="1.0" fill="hsl(210,100%,62%)" style="--dx:-3px;--op:0.38;animation-duration:12.6s;animation-delay:-11.1s" transform="translate(0,0)"/>
+<circle class="p" cx="798" cy="310" r="1.6" fill="hsl(190,100%,62%)" style="--dx:-23px;--op:0.45;animation-duration:12.4s;animation-delay:-8.6s" transform="translate(0,0)"/>
+<circle class="p" cx="323" cy="310" r="1.4" fill="hsl(190,100%,62%)" style="--dx:-13px;--op:0.88;animation-duration:15.8s;animation-delay:-8.6s" transform="translate(0,0)"/>
+<circle class="p" cx="371" cy="310" r="0.8" fill="hsl(190,100%,62%)" style="--dx:8px;--op:0.49;animation-duration:7.8s;animation-delay:-2.2s" transform="translate(0,0)"/>
+<circle class="p" cx="931" cy="310" r="2.1" fill="hsl(210,100%,62%)" style="--dx:-24px;--op:0.52;animation-duration:10.6s;animation-delay:-0.4s" transform="translate(0,0)"/>
+<circle class="p" cx="279" cy="310" r="1.6" fill="hsl(210,100%,62%)" style="--dx:19px;--op:0.56;animation-duration:12.9s;animation-delay:-9.2s" transform="translate(0,0)"/>
+<circle class="p" cx="391" cy="310" r="1.0" fill="hsl(210,100%,62%)" style="--dx:20px;--op:0.70;animation-duration:7.4s;animation-delay:-6.2s" transform="translate(0,0)"/>
+<circle class="p" cx="881" cy="310" r="1.0" fill="hsl(210,100%,62%)" style="--dx:20px;--op:0.73;animation-duration:14.4s;animation-delay:-8.4s" transform="translate(0,0)"/>
+<circle class="p" cx="832" cy="310" r="0.8" fill="hsl(210,100%,62%)" style="--dx:-6px;--op:0.60;animation-duration:12.7s;animation-delay:-12.2s" transform="translate(0,0)"/>
+<circle class="p" cx="61" cy="310" r="1.7" fill="hsl(210,100%,62%)" style="--dx:15px;--op:0.76;animation-duration:11.4s;animation-delay:-0.0s" transform="translate(0,0)"/>
+<circle class="p" cx="604" cy="310" r="1.9" fill="hsl(210,100%,62%)" style="--dx:15px;--op:0.82;animation-duration:13.7s;animation-delay:-6.5s" transform="translate(0,0)"/>
+<circle class="p" cx="282" cy="310" r="1.2" fill="hsl(190,100%,62%)" style="--dx:-1px;--op:0.73;animation-duration:11.4s;animation-delay:-4.4s" transform="translate(0,0)"/>
+<circle class="p" cx="920" cy="310" r="1.8" fill="hsl(210,100%,62%)" style="--dx:8px;--op:0.73;animation-duration:12.4s;animation-delay:-4.1s" transform="translate(0,0)"/>
+<circle class="p" cx="745" cy="310" r="1.6" fill="hsl(190,100%,62%)" style="--dx:10px;--op:0.72;animation-duration:9.4s;animation-delay:-6.3s" transform="translate(0,0)"/>
+<circle class="p" cx="349" cy="310" r="1.5" fill="hsl(190,100%,62%)" style="--dx:2px;--op:0.52;animation-duration:13.9s;animation-delay:-13.8s" transform="translate(0,0)"/>
+<circle class="p" cx="103" cy="310" r="1.3" fill="hsl(210,100%,62%)" style="--dx:-3px;--op:0.50;animation-duration:14.4s;animation-delay:-13.9s" transform="translate(0,0)"/>
+<circle class="p" cx="252" cy="310" r="1.1" fill="hsl(210,100%,62%)" style="--dx:23px;--op:0.42;animation-duration:8.3s;animation-delay:-4.3s" transform="translate(0,0)"/>
+<circle class="p" cx="984" cy="310" r="2.2" fill="hsl(190,100%,62%)" style="--dx:-1px;--op:0.36;animation-duration:9.1s;animation-delay:-8.2s" transform="translate(0,0)"/>
+<circle class="p" cx="4" cy="310" r="1.5" fill="hsl(190,100%,62%)" style="--dx:-6px;--op:0.42;animation-duration:13.5s;animation-delay:-5.6s" transform="translate(0,0)"/>
+<circle class="p" cx="398" cy="310" r="1.3" fill="hsl(190,100%,62%)" style="--dx:11px;--op:0.85;animation-duration:8.1s;animation-delay:-7.5s" transform="translate(0,0)"/>
+<circle class="t" cx="348" cy="112" r="1.0" fill="#bfe3ff" style="animation-duration:5.0s;animation-delay:-2.9s"/>
+<circle class="t" cx="433" cy="128" r="0.9" fill="#bfe3ff" style="animation-duration:2.1s;animation-delay:-0.2s"/>
+<circle class="t" cx="1002" cy="86" r="1.5" fill="#bfe3ff" style="animation-duration:2.7s;animation-delay:-0.7s"/>
+<circle class="t" cx="613" cy="57" r="1.0" fill="#bfe3ff" style="animation-duration:4.9s;animation-delay:-4.3s"/>
+<circle class="t" cx="974" cy="189" r="1.5" fill="#bfe3ff" style="animation-duration:4.8s;animation-delay:-2.6s"/>
+<circle class="t" cx="863" cy="15" r="1.3" fill="#bfe3ff" style="animation-duration:3.4s;animation-delay:-2.5s"/>
+<circle class="t" cx="773" cy="86" r="0.6" fill="#bfe3ff" style="animation-duration:4.8s;animation-delay:-0.6s"/>
+<circle class="t" cx="567" cy="103" r="0.9" fill="#bfe3ff" style="animation-duration:4.2s;animation-delay:-4.1s"/>
+<circle class="t" cx="312" cy="197" r="0.9" fill="#bfe3ff" style="animation-duration:3.7s;animation-delay:-1.4s"/>
+<circle class="t" cx="201" cy="48" r="0.8" fill="#bfe3ff" style="animation-duration:4.7s;animation-delay:-2.3s"/>
+<circle class="t" cx="264" cy="272" r="1.6" fill="#bfe3ff" style="animation-duration:3.3s;animation-delay:-0.5s"/>
+<circle class="t" cx="231" cy="27" r="0.9" fill="#bfe3ff" style="animation-duration:2.3s;animation-delay:-0.5s"/>
+<circle class="t" cx="310" cy="171" r="1.5" fill="#bfe3ff" style="animation-duration:4.2s;animation-delay:-1.8s"/>
+<circle class="t" cx="497" cy="157" r="1.0" fill="#bfe3ff" style="animation-duration:3.0s;animation-delay:-0.2s"/>
+<circle class="t" cx="333" cy="290" r="0.7" fill="#bfe3ff" style="animation-duration:3.5s;animation-delay:-2.2s"/>
+<circle class="t" cx="1035" cy="65" r="0.9" fill="#bfe3ff" style="animation-duration:2.7s;animation-delay:-1.1s"/>
+<circle class="t" cx="535" cy="286" r="1.4" fill="#bfe3ff" style="animation-duration:4.6s;animation-delay:-0.1s"/>
+<circle class="t" cx="39" cy="213" r="1.5" fill="#bfe3ff" style="animation-duration:3.4s;animation-delay:-2.0s"/>
+<circle class="t" cx="0" cy="117" r="1.5" fill="#bfe3ff" style="animation-duration:4.5s;animation-delay:-3.8s"/>
+<circle class="t" cx="1167" cy="75" r="0.7" fill="#bfe3ff" style="animation-duration:2.5s;animation-delay:-1.3s"/>
+<circle class="t" cx="818" cy="282" r="1.3" fill="#bfe3ff" style="animation-duration:3.9s;animation-delay:-3.0s"/>
+<circle class="t" cx="549" cy="165" r="0.6" fill="#bfe3ff" style="animation-duration:4.3s;animation-delay:-1.0s"/>
+<circle class="t" cx="1104" cy="194" r="0.9" fill="#bfe3ff" style="animation-duration:2.4s;animation-delay:-0.6s"/>
+<circle class="t" cx="764" cy="210" r="0.7" fill="#bfe3ff" style="animation-duration:2.2s;animation-delay:-1.2s"/>
+<circle class="t" cx="699" cy="116" r="0.8" fill="#bfe3ff" style="animation-duration:3.8s;animation-delay:-0.0s"/>
+<circle class="t" cx="362" cy="138" r="1.6" fill="#bfe3ff" style="animation-duration:3.9s;animation-delay:-3.5s"/>
+<circle class="t" cx="570" cy="70" r="0.8" fill="#bfe3ff" style="animation-duration:4.9s;animation-delay:-3.4s"/>
+<circle class="t" cx="369" cy="7" r="1.1" fill="#bfe3ff" style="animation-duration:4.0s;animation-delay:-1.7s"/>
+<circle class="t" cx="309" cy="200" r="1.5" fill="#bfe3ff" style="animation-duration:2.7s;animation-delay:-0.1s"/>
+<circle class="t" cx="406" cy="126" r="1.3" fill="#bfe3ff" style="animation-duration:2.6s;animation-delay:-2.1s"/>
+<circle class="t" cx="887" cy="151" r="0.8" fill="#bfe3ff" style="animation-duration:4.9s;animation-delay:-1.5s"/>
+<circle class="t" cx="984" cy="69" r="0.8" fill="#bfe3ff" style="animation-duration:4.3s;animation-delay:-1.3s"/>
+<circle class="t" cx="1142" cy="149" r="0.8" fill="#bfe3ff" style="animation-duration:2.7s;animation-delay:-1.1s"/>
+<circle class="t" cx="798" cy="285" r="0.7" fill="#bfe3ff" style="animation-duration:3.2s;animation-delay:-0.7s"/>
+<circle class="t" cx="1169" cy="43" r="0.7" fill="#bfe3ff" style="animation-duration:2.2s;animation-delay:-0.9s"/>
+<circle class="t" cx="1078" cy="265" r="1.3" fill="#bfe3ff" style="animation-duration:5.0s;animation-delay:-4.7s"/>
+<circle class="t" cx="395" cy="56" r="1.5" fill="#bfe3ff" style="animation-duration:4.2s;animation-delay:-0.1s"/>
+<circle class="t" cx="797" cy="114" r="1.0" fill="#bfe3ff" style="animation-duration:3.0s;animation-delay:-0.5s"/>
+<circle class="t" cx="3" cy="84" r="1.0" fill="#bfe3ff" style="animation-duration:4.9s;animation-delay:-0.6s"/>
+<circle class="t" cx="1157" cy="62" r="1.0" fill="#bfe3ff" style="animation-duration:4.5s;animation-delay:-3.7s"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="hsl(210,100%,60%)" stroke-opacity=".25"/>
+<text x="600" y="145" text-anchor="middle" font-size="58" font-weight="700" fill="url(#tx)">Siddharth Zinzuwadia</text>
+<text x="600" y="195" text-anchor="middle" font-size="24" fill="#cbd5e1">Senior React Native &amp; Frontend Engineer</text>
+<text x="600" y="232" text-anchor="middle" font-size="16" fill="#94a3b8" letter-spacing="2">7+ YEARS · MOBILE &amp; WEB · RAJKOT, INDIA</text>
+</svg>
